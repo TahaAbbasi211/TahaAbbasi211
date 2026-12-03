@@ -76,21 +76,3 @@
 | [**Tag To-Do List**](https://github.com/TahaAbbasi211/tag-to-do-list) | Android to-do app with a timer, multiple themes, and 5 languages | Kotlin, Android |
 | [**VPN-Store-bot**](https://github.com/TahaAbbasi211/VPN-Store-bot) | [Telegram VPN Store bot - Free to use] | [Python - VPS] |
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=TahaAbbasi211&theme=radical&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=TahaAbbasi211&theme=radical&hide_border=true&layout=compact" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=TahaAbbasi211&theme=radical&hide_border=true" alt="GitHub streak"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TahaAbbasi211&label=Profile%20views&color=blueviolet&style=flat-square" alt="Profile views"/>
-</p>
