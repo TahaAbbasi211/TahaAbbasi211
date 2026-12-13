@@ -19,7 +19,7 @@
 
 - 🎓 Studying **Biomedical Engineering**
 - 🔬 Currently learning **Data Science & AI**, with a focus on biomedical signals and medical data
-- 🌱 Working on: **Veyra VPN clients (Windows/Android) and Tag to-do list v2.5**
+- 🌱 Working on: **biomedical ML projects and [BioVanta](https://biovanta.ir)**
 - 📫 Reach me by email: **tahaabbasi211@gmail.com**
 
 ---
@@ -70,9 +70,9 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**biomed-ml**](https://github.com/TahaAbbasi211/biomed-ml) | Extensible ML framework for biomedical data with YAML experiments and a Streamlit app; EEG seizure detection, F1 0.94 with group-aware cross-validation | Python, scikit-learn, Streamlit |
+| [**biomed-ml**](https://github.com/TahaAbbasi211/biomed-ml) | Extensible ML framework for biomedical data with YAML experiments and a Streamlit app; EEG seizure detection (Random Forest: 97.48% accuracy, ROC-AUC 0.9951, group-aware cross-validation) | Python, scikit-learn, Streamlit |
 | [**ecg-arrhythmia-classification**](https://github.com/TahaAbbasi211/ecg-arrhythmia-classification) | ECG heartbeat classification with HistGradientBoosting and a Streamlit app, 94.7% accuracy on MIT-BIH DS2 (macro-F1 0.701) and 96.4% on SVDB (macro-F1 0.827) | Python, scikit-learn, Streamlit, Dart |
-| [**heart-disease-risk-prediction**](https://github.com/TahaAbbasi211/heart-disease-risk-prediction) | Heart disease risk prediction with logistic regression (model.json v2), bilingual Streamlit app, and BioVanta Heart Android app (V2.0.0) | Python, Jupyter, Dart, Flutter |
-| [**Tag To-Do List**](https://github.com/TahaAbbasi211/tag-to-do-list) | Android to-do app with a timer, multiple themes, and 5 languages | Kotlin, Android |
-| [**VPN-Store-bot**](https://github.com/TahaAbbasi211/VPN-Store-bot) | Telegram shop bot with a Persian UI for selling VPN plans and app subscriptions | Python, pyTelegramBotAPI, SQLAlchemy |
+| [**heart-disease-risk-prediction**](https://github.com/TahaAbbasi211/heart-disease-risk-prediction) | Heart disease risk prediction with logistic regression (model.json v2, ROC-AUC 0.9665), bilingual Streamlit app, and BioVanta Heart Android app (V2.0.0) | Python, Jupyter, Dart, Flutter |
+
+
 
