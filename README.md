@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Taha 👋</h1>
 
 <p align="center">
-  <b>Biomedical Engineering student</b> exploring <b>Data Science</b> and <b>Artificial Intelligence</b>.<br/>
-  I enjoy building projects where machine learning meets healthcare.
+  <b>Biomedical ML engineer</b> building machine learning for <b>ECG &amp; EEG</b> — with honest, patient-wise validation.<br/>
+  Founder of <a href="https://biovanta.ir"><b>BioVanta</b></a>. Open to remote research and freelance collaboration.
 </p>
 
 <p align="center">
@@ -17,9 +17,11 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Studying **Biomedical Engineering**
-- 🔬 Currently learning **Data Science & AI**, with a focus on biomedical signals and medical data
-- 🌱 Working on: **biomedical ML projects and [BioVanta](https://biovanta.ir)**
+- 🎓 Biomedical Engineering student (Islamic Azad University, Central Tehran Branch)
+- 🔬 I build ML models for biomedical signals — ECG arrhythmia classification, EEG seizure detection, heart-disease risk
+- 📊 Validation first: patient-wise splits, external test sets, no leakage — **94.7%** on MIT-BIH DS2, **96.4%** external on SVDB, **97.48%** EEG seizure detection (ROC-AUC 0.9951)
+- 🌱 Building **[BioVanta](https://biovanta.ir)** — projects, live demos and writing on biomedical AI
+- 🤝 Open to remote internships, research assistantships and freelance ML projects
 - 📫 Reach me by email: **tahaabbasi211@gmail.com**
 
 ---
@@ -73,6 +75,7 @@
 | [**biomed-ml**](https://github.com/TahaAbbasi211/biomed-ml) | Extensible ML framework for biomedical data with YAML experiments and a Streamlit app; EEG seizure detection (Random Forest: 97.48% accuracy, ROC-AUC 0.9951, group-aware cross-validation) | Python, scikit-learn, Streamlit |
 | [**ecg-arrhythmia-classification**](https://github.com/TahaAbbasi211/ecg-arrhythmia-classification) | ECG heartbeat classification with HistGradientBoosting and a Streamlit app, 94.7% accuracy on MIT-BIH DS2 (macro-F1 0.701) and 96.4% on SVDB (macro-F1 0.827) | Python, scikit-learn, Streamlit, Dart |
 | [**heart-disease-risk-prediction**](https://github.com/TahaAbbasi211/heart-disease-risk-prediction) | Heart disease risk prediction with logistic regression (model.json v2, ROC-AUC 0.9665), bilingual Streamlit app, and BioVanta Heart Android app (V2.0.0) | Python, Jupyter, Dart, Flutter |
+
 
 
 
