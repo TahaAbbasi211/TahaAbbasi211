@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Biomedical Engineering student (Islamic Azad University, Central Tehran Branch)
+- 🎓 Biomedical Engineer (Islamic Azad University, Central Tehran Branch)
 - 🔬 I build ML models for biomedical signals — ECG arrhythmia classification, EEG seizure detection, heart-disease risk
 - 📊 Validation first: patient-wise splits, external test sets, no leakage — **94.7%** on MIT-BIH DS2, **96.4%** external on SVDB, **97.48%** EEG seizure detection (ROC-AUC 0.9951)
 - 🌱 Building **[BioVanta](https://biovanta.ir)** — projects, live demos and writing on biomedical AI
