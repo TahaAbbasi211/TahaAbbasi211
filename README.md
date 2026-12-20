@@ -84,6 +84,7 @@ Also shipped: **Tag**, a Persian offline Android to-do app with a published inst
 | [**biomed-ml**](https://github.com/TahaAbbasi211/biomed-ml) | Extensible ML framework for biomedical data with YAML experiments and a Streamlit app; EEG seizure detection (Random Forest: 97.48% accuracy, ROC-AUC 0.9951, group-aware cross-validation); CHB-MIT continuous scalp-EEG benchmark, patient-wise F1 0.5324 / ROC-AUC 0.8685, leakage +0.3163 | Python, scikit-learn, Streamlit |
 | [**ecg-arrhythmia-classification**](https://github.com/TahaAbbasi211/ecg-arrhythmia-classification) | ECG heartbeat classification with HistGradientBoosting and a Streamlit app, 94.7% accuracy on MIT-BIH DS2 (macro-F1 0.701) and 96.4% on SVDB (macro-F1 0.827) | Python, scikit-learn, Streamlit, Dart |
 | [**heart-disease-risk-prediction**](https://github.com/TahaAbbasi211/heart-disease-risk-prediction) | Heart disease risk prediction with logistic regression (model.json v2, ROC-AUC 0.9665), bilingual Streamlit app, and BioVanta Heart Android app (V2.0.0) | Python, Jupyter, Dart, Flutter |
+| [**delgarm**](https://github.com/TahaAbbasi211/delgarm) | Offline Persian Android medication reminder for older adults with automatic caregiver SMS alerts when a dose is not confirmed; no server, account, or internet permission, published APK (v0.0.3) | Dart, Flutter |
 
 
 
