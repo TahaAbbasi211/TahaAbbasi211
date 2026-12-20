@@ -15,11 +15,20 @@
 
 ---
 
+## 🚀 Start here
+
+1. **[biomed-ml](https://github.com/TahaAbbasi211/biomed-ml)** — for the research work: an extensible ML framework for biomedical signals (EEG seizure detection, CHB-MIT patient-wise benchmark, ECG, heart disease) with YAML experiments and honest validation. [Read the results](https://github.com/TahaAbbasi211/biomed-ml#results-summary)
+2. **[ecg-arrhythmia-classification](https://github.com/TahaAbbasi211/ecg-arrhythmia-classification)** — to see a model shipped in an app: heartbeat classification running fully offline in an Android app and a Streamlit demo. [Download the APK](https://github.com/TahaAbbasi211/ecg-arrhythmia-classification/releases/latest)
+
+Also shipped: **Tag**, a Persian offline Android to-do app with a published installable APK — [download Tag](https://biovanta.ir/assets/downloads/Tag-2.4-release.apk). Details and scores live in each project's README.
+
+---
+
 ## 🧑‍💻 About Me
 
 - 🎓 Biomedical Engineer (Islamic Azad University, Central Tehran Branch)
 - 🔬 I build ML models for biomedical signals — ECG arrhythmia classification, EEG seizure detection, heart-disease risk
-- 📊 Validation first: patient-wise splits, external test sets, no leakage — **94.7%** on MIT-BIH DS2, **96.4%** external on SVDB, **97.48%** EEG seizure detection (ROC-AUC 0.9951), **CHB-MIT patient-wise F1 0.5324** (ROC-AUC 0.8685; random-split leakage +0.3163)
+- 📊 Validation first: patient-wise splits, external test sets, leakage-aware evaluation (MIT-BIH DS2: 22 records, 21 patients unseen in training) — **94.7%** on MIT-BIH DS2, **96.4%** external on SVDB, **97.48%** EEG seizure detection (ROC-AUC 0.9951), **CHB-MIT patient-wise F1 0.5324** (ROC-AUC 0.8685; random-split leakage +0.3163)
 - 🌱 Building **[BioVanta](https://biovanta.ir)** — projects, live demos and writing on biomedical AI
 - 🤝 Open to remote internships, research assistantships and freelance ML projects
 - 📫 Reach me by email: **tahaabbasi211@gmail.com**
