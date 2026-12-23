@@ -10,7 +10,7 @@
   <a href="https://t.me/callmetaha"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
   <a href="https://www.linkedin.com/in/tahaabbasi211"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.biovanta.ir"><img src="assets/website-badge.svg" alt="Website"/></a>
-  <a href="mailto:tahaabbasi211@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>   <a href="https://x.com/vectorirqol"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:info@biovanta.ir"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>   <a href="https://x.com/vectorirqol"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
 ---
@@ -31,7 +31,7 @@ Also shipped: **Tag**, a Persian offline Android to-do app with a published inst
 - 📊 Validation first: patient-wise splits, external test sets, leakage-aware evaluation (MIT-BIH DS2: 22 records, 21 patients unseen in training) — **94.7%** on MIT-BIH DS2, **96.4%** external on SVDB, **97.48%** EEG seizure detection (ROC-AUC 0.9951), **CHB-MIT patient-wise F1 0.5324** (ROC-AUC 0.8685; random-split leakage +0.3163)
 - 🌱 Building **[BioVanta](https://biovanta.ir)** — projects, live demos and writing on biomedical AI
 - 🤝 Open to remote internships, research assistantships and freelance ML projects
-- 📫 Reach me by email: **tahaabbasi211@gmail.com**
+- 📫 Reach me by email: **info@biovanta.ir**
 
 ---
 
